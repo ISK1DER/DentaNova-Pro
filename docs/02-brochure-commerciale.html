@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brochure Commerciale 4 pages — DentaNova Pro</title>
+  <link rel="stylesheet" href="commercial.css" />
+  <style>
+    .cover-box {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 268mm;
+    }
+    .kpi-pill {
+      background: #f0fdfa;
+      border: 1px solid #99f6e4;
+      border-radius: 12px;
+      padding: 14px;
+      text-align: center;
+    }
+    .kpi-pill strong {
+      display: block;
+      font-size: 22px;
+      color: var(--teal-900);
+      font-weight: 800;
+    }
+    .kpi-pill span {
+      font-size: 11.5px;
+      color: var(--slate-600);
+    }
+  </style>
+</head>
+<body>
+  <div class="print-toolbar no-print">
+    <div class="title">📘 Brochure Commerciale DentaNova Pro (4 pages A4 prêtes pour PDF)</div>
+    <div class="actions">
+      <a class="btn btn-secondary" href="index.html">← Portail Commercial</a>
+      <button class="btn btn-primary" onclick="window.print()">🖨️ Imprimer / Enregistrer en PDF (4 pages)</button>
+    </div>
+  </div>
+
+  <!-- PAGE 1 : COUVERTURE -->
+  <section class="sheet">
+    <div class="cover-box">
+      <div>
+        <div class="hero-banner" style="padding: 28px 26px;">
+          <div class="hero-kicker">Brochure Officielle • Version 1.0 • Windows 10 &amp; 11 Multi-Postes</div>
+          <h1 style="font-size: 31px; margin-bottom: 10px;">
+            DentaNova Pro<br />
+            Le logiciel de gestion conçu pour les cabinets et cliniques dentaires exigeants.
+          </h1>
+          <p style="font-size: 15px; line-height: 1.55;">
+            Pilotez votre activité clinique, votre accueil, vos encaissements en Dinars (DT), votre laboratoire de prothèses et vos sauvegardes en toute souveraineté — <strong>sans dépendre d’une connexion Internet pour travailler chaque jour</strong>.
+          </p>
+        </div>
+
+        <div class="grid-3" style="margin: 18px 0;">
+          <div class="kpi-pill">
+            <strong>100 % Local &amp; LAN</strong>
+            <span>Aucune panne Internet n’arrête vos consultations</span>
+          </div>
+          <div class="kpi-pill">
+            <strong>AES-256-GCM</strong>
+            <span>Sauvegarde Cloud chiffrée (OneDrive / Google Drive)</span>
+          </div>
+          <div class="kpi-pill">
+            <strong>15 Jours Offerts</strong>
+            <span>Essai intégral sans carte ni engagement</span>
+          </div>
+        </div>
+
+        <div class="section-title">
+          <span>Les 7 piliers qui distinguent DentaNova Pro</span>
+        </div>
+
+        <div class="grid-2" style="gap: 11px;">
+          <div class="card">
+            <h3>1. Souveraineté totale de vos données médicales</h3>
+            <p>Votre base patient reste physiquement dans votre cabinet sur votre Poste Principal (SQLite WAL haute fiabilité), jamais revendue ni exposée en clair sur des serveurs tiers.</p>
+          </div>
+          <div class="card">
+            <h3>2. Multi-postes temps réel sans serveur coûteux</h3>
+            <p>Reliez simplement l’accueil, la salle d’attente et les fauteuils sur votre Wi-Fi ou câble réseau local : un patient marqué « Arrivé » s’affiche instantanément chez le praticien.</p>
+          </div>
+          <div class="card">
+            <h3>3. Rappels WhatsApp en 1 clic (0 DT / SMS)</h3>
+            <p>Réduisez immédiatement les rendez-vous oubliés grâce aux rappels WhatsApp personnalisables générés automatiquement pour les RDV de demain.</p>
+          </div>
+          <div class="card">
+            <h3>4. Taillé pour la pratique tunisienne &amp; maghrébine</h3>
+            <p>Montants en Dinars (`DT`) et millimes, règlements échelonnés par tranches, suivi CNAM/CNSS/CNRPS/mutuelles, remises et journal de caisse comptable.</p>
+          </div>
+          <div class="card">
+            <h3>5. Sécurité anti-crash &amp; changement de PC</h3>
+            <p>Sauvegardez automatiquement en local + sur Google Drive / OneDrive chiffré avec votre mot de passe maître. Si votre PC brûle ou casse, restaurez tout sur un nouveau PC dès l’installation.</p>
+          </div>
+          <div class="card">
+            <h3>6. Identité visuelle de votre cabinet</h3>
+            <p>Importez votre logo dès la première ouverture : il habille votre logiciel, devient l’icône de la fenêtre Windows et signe tous vos devis, ordonnances et courriers confrères PDF.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-footer">
+        <div>
+          <strong>DentaNova Pro — Direction Commerciale &amp; Support</strong><br />
+          WhatsApp &amp; Tél : <strong>+216 23 646 943</strong> &nbsp;•&nbsp; E-mail : <strong>iskanderkh@gmail.com</strong>
+        </div>
+        <div style="text-align: right;">
+          Page 1 / 4 • <strong>github.com/ISK1DER/DentaNova-Pro</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 2 : MODULES CLINIQUES & GESTION QUOTIDIENNE -->
+  <section class="sheet">
+    <div class="section-title" style="margin-top: 0;">
+      <span>Modules Cliniques, Agenda &amp; Encaissements</span>
+      <span class="badge">Inclus dès la formule Solo</span>
+    </div>
+
+    <div class="grid-2" style="margin-bottom: 12px;">
+      <div class="card-teal">
+        <h3>👤 Fiches Patients &amp; Alertes Critiques</h3>
+        <ul class="clean">
+          <li>Recherche instantanée par nom, prénom, téléphone ou CIN.</li>
+          <li><strong>Bandeau d’alerte médicale immédiat</strong> : allergies médicamenteuses, diabète, HTA, cardiopathie, anticoagulants, grossesse.</li>
+          <li>Antécédents médicaux &amp; chirurgicaux structurés.</li>
+          <li>Historique chronologique unifié de toutes les visites.</li>
+        </ul>
+      </div>
+
+      <div class="card-teal">
+        <h3>🦷 Odontogramme Interactif FDI (32 Dents)</h3>
+        <ul class="clean">
+          <li>Schéma dentaire adulte normalisé FDI cliquable par dent.</li>
+          <li>Suivi visuel des états : saine, carie, traitée, couronne, implant, absente, à surveiller, à extraire.</li>
+          <li>Notes cliniques datées liées à chaque dent et acte réalisé.</li>
+          <li>Synchronisation immédiate avec le plan de traitement et le devis.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>📋 Catalogue d’Actes, Devis PDF &amp; Consultations</h3>
+        <ul class="clean">
+          <li>Catalogue d’actes personnalisable par spécialité (Conservateur, Endodontie, Prothèse, ODF, Implantologie, Parodontologie) avec tarifs en DT.</li>
+          <li>Génération de <strong>Plans de traitement &amp; Devis PDF</strong> à l’en-tête et logo du cabinet, suivi accepté / en cours / terminé.</li>
+          <li>Protection anti double-facturation sur les actes déjà facturés.</li>
+          <li>Journal de consultation rapide avec calcul de reste à payer.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>📅 Agenda Fauteuils, Salle d’Attente &amp; WhatsApp</h3>
+        <ul class="clean">
+          <li>Vue jour / semaine claire avec statuts couleur (Planifié, Confirmé, En salle d’attente, Au fauteuil, Terminé, Absent).</li>
+          <li><strong>Salle d’attente temps réel</strong> sur tous les postes du réseau local via WebSocket.</li>
+          <li>Onglet <strong>Rappels WhatsApp</strong> listant les patients de demain avec message automatique modifiable et suivi « Rappel envoyé / Confirmé ».</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-title">
+      <span>Facturation par Tranches, Caisse &amp; Mutuelles</span>
+    </div>
+
+    <div class="grid-2" style="margin-bottom: 12px;">
+      <div class="card">
+        <h3>💳 Paiements Échelonnés &amp; Soldes Patients</h3>
+        <ul class="clean">
+          <li>Encaissement total ou par avances / tranches successives (Espèces, Chèque, Carte/TPE, Virement, Prise en charge).</li>
+          <li>Calcul automatique du total, versé et reste dû par patient et global cabinet.</li>
+          <li>Édition immédiate de reçus d’encaissement et factures PDF.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>📊 Journal de Caisse, CNAM &amp; Export Comptable</h3>
+        <ul class="clean">
+          <li>Tableau de bord chiffre d’affaires du jour, du mois, taux de recouvrement et top actes.</li>
+          <li>Suivi des dossiers mutuelles / CNAM / assurance et relances d’impayés.</li>
+          <li>Export CSV compatible Excel (encodage UTF-8 avec séparateur propre) pour votre expert-comptable.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card-amber">
+      <h3>🔐 Séparation stricte des rôles (Admin / Praticien / Secrétaire / Assistant)</h3>
+      <p>
+        La secrétaire gère l’accueil, les rendez-vous, les encaissements quotidiens et les rappels WhatsApp, mais <strong>ne peut jamais</strong> modifier les notes cliniques protégées, consulter le chiffre d’affaires global annuel, exporter la base patient ni toucher aux sauvegardes sans autorisation Administrateur. Tous les accès sensibles sont journalisés dans l’<strong>Audit Sécurité</strong>.
+      </p>
+    </div>
+
+    <div class="contact-footer">
+      <div><strong>DentaNova Pro</strong> — Page 2 / 4 • Modules Cliniques, Agenda &amp; Facturation</div>
+      <div>WhatsApp : <strong>+216 23 646 943</strong> • <strong>iskanderkh@gmail.com</strong></div>
+    </div>
+  </section>
+
+  <!-- PAGE 3 : PROTHÈSES, STOCK, INTER-CONFRÈRES & SÉCURITÉ CLOUD -->
+  <section class="sheet">
+    <div class="section-title" style="margin-top: 0;">
+      <span>Prothèses, Stock, Prescriptions &amp; Collaboration Confrères</span>
+      <span class="badge">Productivité Cabinet</span>
+    </div>
+
+    <div class="grid-2" style="margin-bottom: 12px;">
+      <div class="card">
+        <h3>💊 Ordonnances &amp; Certificats PDF</h3>
+        <ul class="clean">
+          <li>Base de médicaments pré-intégrée (antibiotiques, antalgiques, AINS, bains de bouche) avec posologies prêtes.</li>
+          <li>Certificats médicaux et justificatifs de présence imprimables en 1 clic avec logo et signature du cabinet.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🩻 Imagerie &amp; Pièces Jointes Patient</h3>
+        <ul class="clean">
+          <li>Centralisation des panoramiques, rétro-alvéolaires, photos cliniques avant/après et comptes-rendus dans le dossier patient.</li>
+          <li>Stockage local sécurisé inclus automatiquement dans les sauvegardes cabinet.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🧪 Suivi Laboratoire &amp; Prothèses</h3>
+        <ul class="clean">
+          <li>Suivi de chaque travail envoyé au prothésiste : laboratoire, type de prothèse, <strong>teinte Vita</strong>, date d’empreinte, date d’essayage et date de pose.</li>
+          <li>Alerte visuelle sur les travaux en retard avant l’arrivée du patient.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>📦 Stock Consommables &amp; Lots / Péremption</h3>
+        <ul class="clean">
+          <li>Suivi des quantités en stock (anesthésiques, composites, gants, fraises, implants) avec seuil d’alerte minimum.</li>
+          <li>Suivi des numéros de lot et dates de péremption pour éviter le gaspillage.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card-teal" style="margin-bottom: 12px;">
+      <h3>🤝 Partage Inter-Confrères Chiffré (<code>.dentapack</code>) &amp; Lettre d’Adressage PDF</h3>
+      <p style="margin-bottom: 6px;">
+        Vous adressez un patient à un implantologue, orthodontiste ou chirurgien maxillo-facial ? Exportez son dossier clinique complet sous forme de paquet <strong><code>.dentapack</code> chiffré AES-256-GCM protégé par code PIN</strong> (avec lettre d’adressage PDF prête à imprimer). Le confrère équipé de DentaNova Pro l’importe en 5 secondes dans sa base sans ressaisie ni perte de qualité.
+      </p>
+    </div>
+
+    <div class="section-title">
+      <span>Sauvegarde Anti-Crash, Transfert PC &amp; Mises à jour en 1 Clic</span>
+    </div>
+
+    <div class="grid-3" style="margin-bottom: 12px;">
+      <div class="card">
+        <h3>☁️ Sauvegarde Cloud Chiffrée</h3>
+        <p>Planifiez vos sauvegardes automatiques en local et vers votre dossier synchronisé <strong>Google Drive</strong> ou <strong>OneDrive</strong>. Chaque fichier <code>.dentabackup</code> est chiffré par votre mot de passe : même en cas de vol de compte cloud, personne ne peut lire vos dossiers.</p>
+      </div>
+      <div class="card">
+        <h3>🛟 Restauration Après Crash PC</h3>
+        <p>Votre ordinateur principal tombe en panne ? Réinstallez DentaNova Pro sur le nouveau PC et cliquez dès le 1ᵉʳ écran sur <strong>« Restaurer une sauvegarde (.dentabackup) »</strong> : patients, images, logo et caisse reviennent intacts.</p>
+      </div>
+      <div class="card">
+        <h3>🔄 Transfert de Licence &amp; MAJ</h3>
+        <p>En cas de changement d’ordinateur, votre licence est transférée vers la nouvelle machine avec blocage cryptographique de l’ancien poste. Les nouvelles versions arrivent en notification et s’installent en 1 clic avec sauvegarde préalable automatique.</p>
+      </div>
+    </div>
+
+    <div class="contact-footer">
+      <div><strong>DentaNova Pro</strong> — Page 3 / 4 • Sécurité Médicale, Cloud &amp; Continuité d’Activité</div>
+      <div>WhatsApp : <strong>+216 23 646 943</strong> • <strong>iskanderkh@gmail.com</strong></div>
+    </div>
+  </section>
+
+  <!-- PAGE 4 : TARIFS & DÉMARRAGE -->
+  <section class="sheet">
+    <div class="section-title" style="margin-top: 0;">
+      <span>Offres Commerciales &amp; Démarrage Immédiat</span>
+      <span class="badge badge-star">Essai Gratuit 15 Jours</span>
+    </div>
+
+    <table class="pricing" style="margin-bottom: 12px;">
+      <thead>
+        <tr>
+          <th>Formule</th>
+          <th class="center">Durée</th>
+          <th class="center">Solo (1 p.)</th>
+          <th class="center">Duo ★ (2 p.)</th>
+          <th class="center">Équipe (3 p.)</th>
+          <th class="center">Clinique (4–6 p.)</th>
+          <th class="center">Poste suppl.</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Démo Découverte</strong></td>
+          <td class="center">15 jours</td>
+          <td class="center"><strong>0 DT</strong></td>
+          <td class="center"><strong>0 DT</strong></td>
+          <td class="center"><strong>0 DT</strong></td>
+          <td class="center"><strong>0 DT</strong></td>
+          <td class="center">Inclus</td>
+        </tr>
+        <tr>
+          <td><strong>Trimestriel</strong></td>
+          <td class="center">3 mois (90 j)</td>
+          <td class="center"><strong>135 DT</strong></td>
+          <td class="center"><strong>165 DT</strong></td>
+          <td class="center"><strong>195 DT</strong></td>
+          <td class="center"><strong>315 DT</strong></td>
+          <td class="center">+45 DT / trim.</td>
+        </tr>
+        <tr>
+          <td><strong>Semestriel</strong></td>
+          <td class="center">6 mois (180 j)</td>
+          <td class="center"><strong>240 DT</strong></td>
+          <td class="center"><strong>295 DT</strong></td>
+          <td class="center"><strong>350 DT</strong></td>
+          <td class="center"><strong>570 DT</strong></td>
+          <td class="center">+80 DT / sem.</td>
+        </tr>
+        <tr class="highlight">
+          <td><strong>Annuel ★ (Offre Phare)</strong></td>
+          <td class="center">1 an (365 j)</td>
+          <td class="center"><strong>390 DT</strong></td>
+          <td class="center"><strong>490 DT</strong></td>
+          <td class="center"><strong>590 DT</strong></td>
+          <td class="center"><strong>950 DT</strong></td>
+          <td class="center">+140 DT / an</td>
+        </tr>
+        <tr>
+          <td><strong>À vie (Perpétuelle)</strong></td>
+          <td class="center">Illimitée</td>
+          <td class="center"><strong>1 150 DT</strong></td>
+          <td class="center"><strong>1 450 DT</strong></td>
+          <td class="center"><strong>1 690 DT</strong></td>
+          <td class="center"><strong>2 690 DT</strong></td>
+          <td class="center">+350 DT unique</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="grid-2" style="margin-bottom: 14px;">
+      <div class="card-teal">
+        <h3>🎁 Avantages Offre Annuelle &amp; À Vie</h3>
+        <ul class="clean">
+          <li><strong>Installation &amp; configuration réseau LAN offertes</strong> à distance via AnyDesk.</li>
+          <li><strong>Jusqu’à 28 % d’économie</strong> par rapport au trimestre (soit ~3 mois offerts).</li>
+          <li>Licence <strong>À vie</strong> : 1ʳᵉ année complète de mises à jour et support prioritaire incluse ; Pack Maintenance An 2+ optionnel (Solo 190 DT • Duo 240 DT • Équipe 290 DT • Clinique 450 DT/an).</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>🎓 Formules Personnalisées &amp; Parrainage</h3>
+        <ul class="clean">
+          <li><strong>Jeune praticien / ouverture de cabinet</strong> : accompagnement dédié et période d’installation sur mesure (<code>PERSONNALISE</code>).</li>
+          <li><strong>Parrainage confrère</strong> : dès qu’un confrère recommandé active sa licence, vous recevez <strong>+2 mois gratuits</strong> et il bénéficie de <strong>-10 %</strong> sur sa 1ʳᵉ facture.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="section-title">
+      <span>Comment démarrer dès aujourd’hui ?</span>
+    </div>
+
+    <div class="grid-2" style="margin-bottom: 14px;">
+      <div class="step-box">
+        <div class="step-num">1</div>
+        <div>
+          <strong>Téléchargement (2 minutes)</strong><br />
+          <span style="font-size: 12px; color: var(--slate-600);">Rendez-vous sur <strong>github.com/ISK1DER/DentaNova-Pro</strong> et lancez <code>DentaNova-Pro-Setup-1.1.0.exe</code> sur votre PC principal Windows 10/11.</span>
+        </div>
+      </div>
+      <div class="step-box">
+        <div class="step-num">2</div>
+        <div>
+          <strong>Configuration guidée</strong><br />
+          <span style="font-size: 12px; color: var(--slate-600);">Choisissez <em>Poste Principal</em>, saisissez le nom du cabinet, créez votre compte Docteur Admin et importez votre logo.</span>
+        </div>
+      </div>
+      <div class="step-box">
+        <div class="step-num">3</div>
+        <div>
+          <strong>Essai 15 jours avec votre équipe</strong><br />
+          <span style="font-size: 12px; color: var(--slate-600);">Testez avec vos patients, devis, rappels WhatsApp et postes secrétaires. Configurez votre sauvegarde Google Drive / OneDrive.</span>
+        </div>
+      </div>
+      <div class="step-box">
+        <div class="step-num">4</div>
+        <div>
+          <strong>Activation instantanée de la licence</strong><br />
+          <span style="font-size: 12px; color: var(--slate-600);">Dans l’onglet <em>Licence</em>, envoyez votre Code Machine sur WhatsApp au <strong>+216 23 646 943</strong> et collez la clé reçue.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-banner" style="padding: 16px 20px; margin-bottom: 0;">
+      <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+        <div>
+          <h2 style="margin: 0 0 4px; font-size: 18px;">Prenez rendez-vous pour une démo personnalisée (10 min)</h2>
+          <p style="margin: 0; font-size: 13px;">
+            WhatsApp &amp; Téléphone : <strong>+216 23 646 943</strong> &nbsp;|&nbsp; E-mail : <strong>iskanderkh@gmail.com</strong>
+          </p>
+        </div>
+        <div style="font-size: 12px; text-align: right;">
+          <strong>DentaNova Pro</strong> • Page 4 / 4<br />
+          Support Tunisie &amp; International Francophone
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
