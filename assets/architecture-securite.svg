@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <rect width="1200" height="420" rx="18" fill="#0f172a" />
+
+  <text x="600" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff" text-anchor="middle">
+    Architecture Souveraine : Multi-Postes LAN, Cloud Anti-Crash &amp; Mises à Jour Signées
+  </text>
+  <text x="600" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#94a3b8" text-anchor="middle">
+    Vos données médicales restent chiffrées et sous votre contrôle — jamais stockées en clair sur des serveurs tiers
+  </text>
+
+  <!-- Carte 1 : Cabinet LAN -->
+  <rect x="44" y="108" width="346" height="270" rx="16" fill="#1e293b" stroke="#0d9488" stroke-width="2" />
+  <rect x="66" y="128" width="176" height="26" rx="13" fill="#0d9488" />
+  <text x="154" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#ffffff" text-anchor="middle">
+    1. RÉSEAU CABINET (LAN)
+  </text>
+  <text x="66" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#ffffff">
+    Poste Principal ↔ Secondaires
+  </text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#cbd5e1">
+    <text x="66" y="216">• Base SQLite WAL ultra-rapide en local</text>
+    <text x="66" y="244">• Découverte auto Wi-Fi / Câble Ethernet</text>
+    <text x="66" y="272">• Temps réel accueil ↔ salle d’attente</text>
+    <text x="66" y="300">• Zéro dépendance à Internet au quotidien</text>
+    <text x="66" y="340" font-weight="700" fill="#5eead4">✓ Logo cabinet appliqué sur l’icône &amp; PDF</text>
+  </g>
+
+  <!-- Carte 2 : Cloud Anti-Crash -->
+  <rect x="427" y="108" width="346" height="270" rx="16" fill="#1e293b" stroke="#38bdf8" stroke-width="2" />
+  <rect x="449" y="128" width="210" height="26" rx="13" fill="#0284c7" />
+  <text x="554" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#ffffff" text-anchor="middle">
+    2. CLOUD ANTI-CRASH AES-256
+  </text>
+  <text x="449" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#ffffff">
+    Google Drive &amp; OneDrive
+  </text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#cbd5e1">
+    <text x="449" y="216">• Archives .dentabackup chiffrées par mot</text>
+    <text x="449" y="236">  de passe maître (PBKDF2 + AES-256-GCM)</text>
+    <text x="449" y="268">• Sauvegarde auto vers votre dossier Cloud</text>
+    <text x="449" y="298">• Restauration 1-clic dès le 1ᵉʳ écran</text>
+    <text x="449" y="340" font-weight="700" fill="#7dd3fc">✓ 100 % récupérable même après crash PC</text>
+  </g>
+
+  <!-- Carte 3 : Mises à jour & Transfert -->
+  <rect x="810" y="108" width="346" height="270" rx="16" fill="#1e293b" stroke="#a78bfa" stroke-width="2" />
+  <rect x="832" y="128" width="208" height="26" rx="13" fill="#7c3aed" />
+  <text x="936" y="145" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#ffffff" text-anchor="middle">
+    3. MISES À JOUR &amp; TRANSFERT PC
+  </text>
+  <text x="832" y="182" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#ffffff">
+    Sécurité Ed25519 Native
+  </text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#cbd5e1">
+    <text x="832" y="216">• Notification auto dès chaque nouvelle</text>
+    <text x="832" y="236">  version publiée sur GitHub Releases</text>
+    <text x="832" y="268">• Vérification signature Ed25519 + SHA-256</text>
+    <text x="832" y="298">• Transfert de licence vers nouveau PC</text>
+    <text x="832" y="340" font-weight="700" fill="#c4b5fd">✓ Mode Lecture Seule sans perte à l’échéance</text>
+  </g>
+</svg>

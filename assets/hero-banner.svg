@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360">
+  <defs>
+    <linearGradient id="heroGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#042f2e" />
+      <stop offset="52%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.04" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="url(#heroGrad)" />
+  <circle cx="1050" cy="70" r="190" fill="url(#glowGrad)" />
+  <circle cx="140" cy="310" r="140" fill="url(#glowGrad)" />
+
+  <!-- Badge haut -->
+  <rect x="70" y="44" width="470" height="32" rx="16" fill="#ffffff" fill-opacity="0.14" stroke="#5eead4" stroke-opacity="0.35" />
+  <text x="90" y="65" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ccfbf1" letter-spacing="0.8">
+    LOGICIEL WINDOWS MULTI-POSTES • CABINETS &amp; CLINIQUES DENTAIRES
+  </text>
+
+  <!-- Icône Dent dans badge verre -->
+  <rect x="70" y="96" width="112" height="112" rx="26" fill="#ffffff" fill-opacity="0.12" stroke="#99f6e4" stroke-opacity="0.45" stroke-width="2" />
+  <path d="M126 116 C113 116 101 124 98 139 C95 153 102 169 107 183 C110 192 117 193 120 182 C122 175 123 169 126 169 C129 169 130 175 132 182 C135 193 142 192 145 183 C150 169 157 153 154 139 C151 124 139 116 126 116 Z" fill="#ffffff" />
+  <circle cx="152" cy="122" r="9" fill="#5eead4" />
+
+  <!-- Titre et sous-titre -->
+  <text x="206" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff">
+    DentaNova Pro
+  </text>
+  <text x="208" y="185" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="500" fill="#d1fae5">
+    Gestion Moderne de Cabinet Dentaire — 100 % Local, Multi-Postes LAN &amp; Anti-Crash Cloud
+  </text>
+  <text x="208" y="213" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#a7f3d0">
+    Patients • Odontogramme FDI • Agenda &amp; WhatsApp • Caisse DT &amp; CNAM • Labo &amp; Stock • Google Drive / OneDrive
+  </text>
+
+  <!-- 3 Pastilles clés en bas -->
+  <g transform="translate(70, 254)">
+    <rect x="0" y="0" width="320" height="62" rx="14" fill="#042f2e" fill-opacity="0.52" stroke="#5eead4" stroke-opacity="0.35" />
+    <text x="20" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">100 % Hors-Ligne &amp; LAN</text>
+    <text x="20" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#99f6e4">Zéro panne Internet • Accueil &amp; fauteuils synchronisés</text>
+
+    <rect x="342" y="0" width="340" height="62" rx="14" fill="#042f2e" fill-opacity="0.52" stroke="#5eead4" stroke-opacity="0.35" />
+    <text x="362" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">Sauvegarde Cloud AES-256</text>
+    <text x="362" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#99f6e4">Chiffrée sur OneDrive / Google Drive • Anti-crash PC</text>
+
+    <rect x="704" y="0" width="356" height="62" rx="14" fill="#ffffff" fill-opacity="0.96" />
+    <text x="724" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0f766e">Essai Gratuit 15 Jours (0 DT)</text>
+    <text x="724" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#334155">Toutes fonctions • Sans carte • Données conservées</text>
+  </g>
+</svg>
