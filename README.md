@@ -66,17 +66,17 @@
 
 Toutes les fonctionnalités sont incluses dès la formule Solo. Le tarif varie uniquement selon la **durée** et le **nombre de postes connectés simultanément** en réseau local :
 
-| Formule | Durée *(Grâce)* | **Solo** *(1 poste)* | **Standard ★** *(2–3 postes)* | **Clinique** *(4–6 postes)* | Poste suppl. *(> 6)* |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Démo Découverte** | 15 jours | **0 DT** | **0 DT** | **0 DT** | Inclus |
-| **Trimestriel** *(3 mois)* | 90 j *(5 j)* | **135 DT** *(45 DT/m)* | **195 DT** *(65 DT/m)* | **315 DT** *(105 DT/m)* | +45 DT / trim. |
-| **Semestriel** *(6 mois)* | 180 j *(7 j)* | **240 DT** *(40 DT/m)* | **350 DT** *(58 DT/m)* | **570 DT** *(95 DT/m)* | +80 DT / sem. |
-| **Annuel ★ (Offre Phare)** | 365 j *(7 j)* | **390 DT** *(32,5 DT/m)* | **590 DT** *(49 DT/m)* | **950 DT** *(79 DT/m)* | +140 DT / an |
-| **À vie (Perpétuelle)** | Illimitée *(An 1 MAJ incluse)* | **1 150 DT** | **1 690 DT** | **2 690 DT** | +350 DT unique |
-| **Personnalisée** | 1 à 3 650 j | Prorata / forfait | Prorata / forfait | Prorata / forfait | Sur devis |
+| Formule | Durée *(Grâce)* | **Solo** *(1 poste)* | **Duo ★** *(2 postes : Dr + Sec.)* | **Équipe** *(3 postes)* | **Clinique** *(4–6 postes)* | Poste suppl. *(> 6)* |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Démo Découverte** | 15 jours | **0 DT** | **0 DT** | **0 DT** | **0 DT** | Inclus |
+| **Trimestriel** *(3 mois)* | 90 j *(5 j)* | **135 DT** *(45 DT/m)* | **165 DT** *(55 DT/m)* | **195 DT** *(65 DT/m)* | **315 DT** *(105 DT/m)* | +45 DT / trim. |
+| **Semestriel** *(6 mois)* | 180 j *(7 j)* | **240 DT** *(40 DT/m)* | **295 DT** *(49 DT/m)* | **350 DT** *(58 DT/m)* | **570 DT** *(95 DT/m)* | +80 DT / sem. |
+| **Annuel ★ (Offre Phare)** | 365 j *(7 j)* | **390 DT** *(32,5 DT/m)* | **490 DT** *(~41 DT/m)* | **590 DT** *(49 DT/m)* | **950 DT** *(79 DT/m)* | +140 DT / an |
+| **À vie (Perpétuelle)** | Illimitée *(An 1 MAJ incluse)* | **1 150 DT** | **1 450 DT** | **1 690 DT** | **2 690 DT** | +350 DT unique |
+| **Personnalisée** | 1 à 3 650 j | Prorata / forfait | Prorata / forfait | Prorata / forfait | Prorata / forfait | Sur devis |
 
 - **Installation & configuration réseau LAN offertes à distance** pour toute licence **Annuelle** ou **À vie**.
-- **Licence À vie :** aucune coupure ni limitation à partir de l’An 2 ; **Pack Maintenance & Mises à jour** optionnel dès l’An 2 (Solo **190 DT/an** • Standard **290 DT/an** • Clinique **450 DT/an**).
+- **Licence À vie :** aucune coupure ni limitation à partir de l’An 2 ; **Pack Maintenance & Mises à jour** optionnel dès l’An 2 (Solo **190 DT/an** • Duo **240 DT/an** • Équipe **290 DT/an** • Clinique **450 DT/an**).
 - **Programme Parrainage Confrère :** **+2 mois gratuits** pour le parrain + **-10 %** sur la 1ʳᵉ licence du confrère filleul.
 
 ---
