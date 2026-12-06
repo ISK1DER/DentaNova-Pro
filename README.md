@@ -1,1 +1,1 @@
-# DentaDesk-Releases
+# DentaNova-Pro
