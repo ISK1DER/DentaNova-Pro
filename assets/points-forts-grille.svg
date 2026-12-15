@@ -14,7 +14,7 @@
   <rect x="36" y="96" width="360" height="160" rx="14" fill="#ffffff" stroke="#99f6e4" stroke-width="1.5" />
   <rect x="56" y="114" width="40" height="40" rx="10" fill="#0f766e" />
   <text x="76" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">LAN</text>
-  <text x="108" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">Zéro Panne Internet (100 % LAN)</text>
+  <text x="108" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0f172a">Zéro Panne Internet (100 % LAN)</text>
   <text x="108" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0d9488">SQLite WAL &lt; 30 ms • 50 000+ patients</text>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">
     <text x="56" y="182">• Synchro instantanée accueil ↔ fauteuils</text>
@@ -26,7 +26,7 @@
   <rect x="420" y="96" width="360" height="160" rx="14" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5" />
   <rect x="440" y="114" width="40" height="40" rx="10" fill="#0284c7" />
   <text x="460" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">DT</text>
-  <text x="492" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">100 % Tunisien : DT, CNAM &amp; TEIF</text>
+  <text x="492" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0f172a">100 % Tunisien : DT, CNAM &amp; TEIF</text>
   <text x="492" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0284c7">Millimes • CNAM DCH • El Fatoora 2026</text>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">
     <text x="440" y="182">• Catalogue CNAM/STMDLP &amp; fichier medecins.txt</text>
@@ -38,7 +38,7 @@
   <rect x="804" y="96" width="360" height="160" rx="14" fill="#ffffff" stroke="#c7d2fe" stroke-width="1.5" />
   <rect x="824" y="114" width="40" height="40" rx="10" fill="#4f46e5" />
   <text x="844" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">3D</text>
-  <text x="876" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">Bridge Radio 2D/3D &amp; Chambre Noire</text>
+  <text x="876" y="131" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0f172a">Bridge Radio 2D/3D &amp; Chambre Noire</text>
   <text x="876" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#4f46e5">DICOM (.dcm) • 3D (.stl/.obj/.ply)</text>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">
     <text x="824" y="182">• Négatoscope calibré mm + mesure endo</text>
@@ -51,7 +51,7 @@
   <rect x="36" y="276" width="360" height="160" rx="14" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.5" />
   <rect x="56" y="294" width="40" height="40" rx="10" fill="#059669" />
   <text x="76" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">Rx</text>
-  <text x="108" y="311" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">Ordonnances FR/AR &amp; Papier Vierge</text>
+  <text x="108" y="311" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0f172a">Ordonnances FR/AR &amp; Papier Vierge</text>
   <text x="108" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#059669">450+ médicaments TN • QR Ed25519</text>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">
     <text x="56" y="362">• Import de votre propre papier vierge A5/A4</text>
@@ -63,7 +63,7 @@
   <rect x="420" y="276" width="360" height="160" rx="14" fill="#ffffff" stroke="#fde68a" stroke-width="1.5" />
   <rect x="440" y="294" width="40" height="40" rx="10" fill="#d97706" />
   <text x="460" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#ffffff" text-anchor="middle">TV</text>
-  <text x="492" y="311" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">Écran TV &amp; Tablette Fauteuil PWA</text>
+  <text x="492" y="311" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0f172a">Écran TV &amp; Tablette Fauteuil PWA</text>
   <text x="492" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#b45309">HDMI ou Wi-Fi /tv • Inclus à 0 DT</text>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">
     <text x="440" y="362">• Appel vocal FR/AR anonymisé en salle d’attente</text>
@@ -75,7 +75,7 @@
   <rect x="804" y="276" width="360" height="160" rx="14" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.5" />
   <rect x="824" y="294" width="40" height="40" rx="10" fill="#7c3aed" />
   <text x="844" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff" text-anchor="middle">AES</text>
-  <text x="876" y="311" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="800" fill="#0f172a">Migration Facile &amp; Cloud Anti-Crash</text>
+  <text x="876" y="311" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0f172a">Migration Facile &amp; Cloud Anti-Crash</text>
   <text x="876" y="330" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7c3aed">Scan Papier • Import CSV • AES-256-GCM</text>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">
     <text x="824" y="362">• Reprise archives papier dossier par dossier</text>

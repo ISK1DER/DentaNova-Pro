@@ -59,7 +59,7 @@
   <circle cx="290" cy="94" r="22" fill="#ccfbf1" />
   <text x="277" y="100" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0f766e">MB</text>
   <text x="324" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="800" fill="#0f172a">Mme. Mansouri Beya</text>
-  <text x="324" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#64748b">34 ans • +216 98 412 300 • CNAM Active • Recherche FTS5 &lt; 30 ms • Solde : 250,000 DT</text>
+  <text x="324" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#64748b">34 ans • +216 98 412 300 • CNAM • FTS5 &lt; 30 ms • Solde : 250 DT</text>
 
   <rect x="760" y="74" width="398" height="40" rx="8" fill="#fef2f2" stroke="#fca5a5" />
   <text x="776" y="99" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#b91c1c">
@@ -68,22 +68,22 @@
 
   <!-- Panneau Odontogramme FDI + Onglets -->
   <rect x="252" y="144" width="924" height="292" rx="14" fill="#ffffff" stroke="#e2e8f0" />
-  <text x="272" y="174" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#0f172a">
-    Odontogramme FDI 5 Faces &amp; Parodontogramme
+  <text x="272" y="174" font-family="Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#0f172a">
+    Odontogramme FDI (5 Faces)
   </text>
 
   <!-- Onglets Adulte | Enfant | Mixte | Parodontogramme 6 sites -->
   <g font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700">
-    <rect x="616" y="156" width="68" height="26" rx="6" fill="#0d9488" />
-    <text x="650" y="173" fill="#ffffff" text-anchor="middle">Adulte</text>
-    <rect x="690" y="156" width="68" height="26" rx="6" fill="#f1f5f9" stroke="#cbd5e1" />
-    <text x="724" y="173" fill="#475569" text-anchor="middle">Enfant</text>
-    <rect x="764" y="156" width="64" height="26" rx="6" fill="#f1f5f9" stroke="#cbd5e1" />
-    <text x="796" y="173" fill="#475569" text-anchor="middle">Mixte</text>
-    <rect x="834" y="156" width="164" height="26" rx="6" fill="#eef2ff" stroke="#c7d2fe" />
-    <text x="916" y="173" fill="#3730a3" text-anchor="middle">Parodontogramme 6 sites</text>
-    <rect x="1006" y="156" width="152" height="26" rx="6" fill="#ecfdf5" stroke="#a7f3d0" />
-    <text x="1082" y="173" fill="#047857" text-anchor="middle">(i) 5 faces SVG + Radios</text>
+    <rect x="594" y="156" width="68" height="26" rx="6" fill="#0d9488" />
+    <text x="628" y="173" fill="#ffffff" text-anchor="middle">Adulte</text>
+    <rect x="668" y="156" width="68" height="26" rx="6" fill="#f1f5f9" stroke="#cbd5e1" />
+    <text x="702" y="173" fill="#475569" text-anchor="middle">Enfant</text>
+    <rect x="742" y="156" width="64" height="26" rx="6" fill="#f1f5f9" stroke="#cbd5e1" />
+    <text x="774" y="173" fill="#475569" text-anchor="middle">Mixte</text>
+    <rect x="812" y="156" width="184" height="26" rx="6" fill="#eef2ff" stroke="#c7d2fe" />
+    <text x="904" y="173" fill="#3730a3" text-anchor="middle">Parodontogramme 6 sites</text>
+    <rect x="1002" y="156" width="156" height="26" rx="6" fill="#ecfdf5" stroke="#a7f3d0" />
+    <text x="1080" y="173" fill="#047857" text-anchor="middle">(i) 5 faces + Radios</text>
   </g>
 
   <!-- Arcade Supérieure (18 -> 11 | 21 -> 28) -->
@@ -160,20 +160,20 @@
 
   <!-- Deux cartes bas : Devis Multi-Options A/B/C & Ordonnance FR/AR + Radio 2D/3D -->
   <rect x="252" y="450" width="452" height="190" rx="14" fill="#ffffff" stroke="#e2e8f0" />
-  <text x="272" y="480" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0f172a">
-    Devis Multi-Options (A/B/C) &amp; Consentement FR/AR
+  <text x="272" y="478" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0f172a">
+    Devis Multi-Options (A/B/C)
   </text>
-  <rect x="548" y="492" width="134" height="26" rx="7" fill="#0d9488" />
-  <text x="615" y="509" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">
+  <rect x="536" y="460" width="146" height="26" rx="7" fill="#0d9488" />
+  <text x="609" y="477" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">
     Signer Consentement
   </text>
   <g font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">
-    <text x="272" y="512">Option A • Dent #16 Couronne Zircone (A2)</text><text x="682" y="534" font-weight="700" text-anchor="end">650,000 DT</text>
-    <text x="272" y="534">Option B • Dent #24 Endo + Composite 3 faces</text><text x="682" y="558" font-weight="700" text-anchor="end">180,000 DT</text>
-    <text x="272" y="558">Soins • Dent #46 Détartrage &amp; soin conservateur</text><text x="682" y="582" font-weight="700" text-anchor="end">110,000 DT</text>
-    <line x1="272" y1="596" x2="682" y2="596" stroke="#e2e8f0" />
-    <text x="272" y="620" font-weight="800" fill="#0f766e">Total Devis Retenu (Suivi par tranches DT)</text>
-    <text x="682" y="620" font-size="14" font-weight="800" fill="#0f766e" text-anchor="end">940,000 DT</text>
+    <text x="272" y="514">Option A • Dent #16 Couronne Zircone (A2)</text><text x="682" y="514" font-weight="700" text-anchor="end">650,000 DT</text>
+    <text x="272" y="540">Option B • Dent #24 Endo + Composite 3 faces</text><text x="682" y="540" font-weight="700" text-anchor="end">180,000 DT</text>
+    <text x="272" y="566">Soins • Dent #46 Détartrage &amp; soin</text><text x="682" y="566" font-weight="700" text-anchor="end">110,000 DT</text>
+    <line x1="272" y1="586" x2="682" y2="586" stroke="#e2e8f0" />
+    <text x="272" y="614" font-weight="800" fill="#0f766e">Total Devis Retenu (Suivi tranches DT)</text>
+    <text x="682" y="614" font-size="14" font-weight="800" fill="#0f766e" text-anchor="end">940,000 DT</text>
   </g>
 
   <rect x="722" y="450" width="454" height="190" rx="14" fill="#ffffff" stroke="#e2e8f0" />

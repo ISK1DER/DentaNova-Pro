@@ -28,9 +28,9 @@
 <p>
   <a href="#-pourquoi-dentanova-pro---les-6-points-forts-décisifs">⭐ Points Forts</a>
   &nbsp;|&nbsp;
-  <a href="#️-comparatif-avec-les-autres-solutions-du-marché">⚔️ Comparatif Marché</a>
+  <a href="#-comparatif-avec-les-autres-solutions-du-marché">📊 Comparatif Marché</a>
   &nbsp;|&nbsp;
-  <a href="#️-aperçus-de-lapplication-v21">🖥️ Aperçus</a>
+  <a href="#-aperçus-réels-de-lapplication-v21">💻 Vrais Écrans</a>
   &nbsp;|&nbsp;
   <a href="#-tous-les-modules-inclus-dès-la-formule-solo">🧩 Modules</a>
   &nbsp;|&nbsp;
@@ -58,7 +58,7 @@
 
 ---
 
-## ⚔️ Comparatif avec les Autres Solutions du Marché
+## 📊 Comparatif avec les Autres Solutions du Marché
 
 <p align="center">
   <img src="./assets/comparatif-cout-3ans.svg" alt="Comparatif Coût Total sur 3 Ans en DT et Équipements Inclus à 0 DT" width="100%" />
@@ -84,22 +84,41 @@
 
 ---
 
-## 🖥️ Aperçus de l’Application (v2.1)
+## 💻 Aperçus Réels de l’Application (v2.1)
 
-### 1. Dossier Patient, Odontogramme FDI 5 Faces & Parodontogramme
-*Recherche instantanée FTS5 (`< 30 ms`), bandeau rouge d’alertes médicales, odontogramme Adulte/Enfant/Mixte, devis multi-options A/B/C et ordonnances FR/AR sur votre propre papier vierge.*
+*Captures réalisées directement depuis l’application réelle DentaNova Pro v2.1 (Mode Démo 15 patients tunisiens).*
+
+### 1. Tableau de Bord & Pilotage en Temps Réel (`DT`)
+*Recettes du jour, impayés patients, bénéfice net mensuel, accès direct Dépenses & Clôture Z et postes connectés en réseau local LAN.*
 <p align="center">
-  <img src="./assets/preview-odontogramme.svg" alt="Dossier Clinique, Odontogramme 5 Faces et Devis DentaNova Pro v2.1" width="100%" />
+  <img src="./assets/app-dashboard.png" alt="Tableau de bord réel DentaNova Pro v2.1 en Dinar Tunisien" width="100%" />
 </p>
 
-### 2. Agenda Fauteuils, Écran TV (`/tv`), Rappels WhatsApp & Caisse DT
-*Synchronisation en direct entre l’accueil et le fauteuil, appel vocal FR/AR sur téléviseur HDMI/Wi-Fi, suivi des paiements par tranches, CNAM DCH, Clôture Z et export XML TEIF 1.8.8.*
+### 2. Dossier Patient, Alertes Médicales & Odontogramme FDI 5 Faces
+*Bandeau critique d’allergies, passerelle radiologie directe, onglets Parodontogramme / Devis / Ordonnances / Imagerie et schéma dentaire interactif 5 faces (`O, M, D, V, L`).*
 <p align="center">
-  <img src="./assets/preview-agenda-caisse.svg" alt="Agenda Fauteuils, Écran TV, WhatsApp et Caisse DT DentaNova Pro v2.1" width="100%" />
+  <img src="./assets/app-odontogramme.png" alt="Dossier patient réel et odontogramme 5 faces DentaNova Pro v2.1" width="100%" />
 </p>
 
-### 3. Architecture Souveraine : LAN + TV/PWA, Cloud Anti-Crash & Sécurité Ed25519
-*Base locale SQLite WAL protégée, sauvegardes chiffrées AES-256-GCM sur Google Drive / OneDrive, reprise d’archives papier dossier par dossier et mises à jour signées avec reprise automatique.*
+### 3. Agenda Multi-Fauteuils, Salle d’Attente & Rappels WhatsApp
+*Vue semaine multi-fauteuils, file d’attente temps réel, rappels WhatsApp en 1 clic (`0 DT`), SMS Tunisie, Recalls 6/12 mois et ouverture directe de l’Écran TV.*
+<p align="center">
+  <img src="./assets/app-agenda.png" alt="Agenda multi-fauteuils et salle d'attente réel DentaNova Pro v2.1" width="100%" />
+</p>
+
+### 4. Facturation `DT`, Paiements par Tranches, CNAM & El Fatoora
+*Encaissements par mode de règlement, gestion des impayés, bordereaux CNAM, Notes d’Honoraires XML TEIF 1.8.8, rétrocession praticiens et Clôture Z.*
+<p align="center">
+  <img src="./assets/app-caisse-cnam.png" alt="Caisse DT, bordereaux CNAM et El Fatoora réel DentaNova Pro v2.1" width="100%" />
+</p>
+
+### 5. Écran TV Salle d’Attente (`/tv` HDMI & Wi-Fi)
+*Affichage plein écran anonymisé sur Smart TV ou second écran HDMI avec file d’attente en direct, logo du cabinet et synthèse vocale FR/AR.*
+<p align="center">
+  <img src="./assets/app-ecran-tv.png" alt="Écran TV salle d'attente réel DentaNova Pro v2.1" width="100%" />
+</p>
+
+### Architecture Souveraine : LAN + TV/PWA, Cloud Anti-Crash & Sécurité Ed25519
 <p align="center">
   <img src="./assets/architecture-securite.svg" alt="Architecture Réseau LAN, Cloud Anti-Crash AES-256 et Sécurité Ed25519" width="100%" />
 </p>
@@ -126,7 +145,7 @@
 - **Visionneuses cliniques :** lecteur **DICOM (`.dcm`)** multi-coupes, visionneuse **3D (`.stl` / `.obj` / `.ply`)** orientable à la souris, et négatoscope haute précision avec calibration en millimètres pour l’endodontie.
 - **Papier à en-tête personnalisé & impression :** importez votre image ou PDF vierge cabinet (formats A5 ou A4), visualisez instantanément le rendu dans l’aperçu avant impression intégré et imprimez au millimètre près.
 - **Reprise & Migration :** assistant **Archives Papier** pour numériser ou importer des dossiers existants dossier par dossier (images, PDF, WIA/TWAIN), import structuré **CSV/Excel** pour vos fichiers patients existants, et archivage chiffré **`.dentapack`** (avec code PIN) pour adresser un patient à un confrère spécialiste.
-- **Sécurité & Continuité :** clé cryptographique **Ed25519 + SHA-256**, chiffrement **PBKDF2 + AES-256-GCM** (`.dentabackup`), journal d’audit infalsifiable en base locale, touches rapides **`F9` Confidentialité**, téléchargement accéléré des mises à jour GitHub Releases avec reprise automatique et sauvegarde pré-mise à jour.
+- **Sécurité & Continuité :** clé cryptographique **Ed25519 + SHA-256**, chiffrement **PBKDF2 + AES-256-GCM** (`.dentabackup`), journal d’audit infalsifiable en base locale, touche rapide **`F9` Confidentialité**, téléchargement accéléré des mises à jour GitHub Releases avec reprise automatique et sauvegarde pré-mise à jour.
 
 </details>
 

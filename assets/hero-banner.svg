@@ -33,7 +33,7 @@
   </g>
 
   <!-- Badge haut -->
-  <rect x="64" y="34" width="602" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#5eead4" stroke-opacity="0.40" />
+  <rect x="64" y="34" width="676" height="32" rx="16" fill="#ffffff" fill-opacity="0.12" stroke="#5eead4" stroke-opacity="0.40" />
   <text x="84" y="55" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#ccfbf1" letter-spacing="0.8">
     SUITE DENTAIRE WINDOWS • 100 % TUNISIE (DT) • HORS-LIGNE &amp; MULTI-POSTES LAN
   </text>
@@ -53,8 +53,8 @@
   <text x="216" y="138" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff">
     DentaNova Pro
   </text>
-  <rect x="606" y="102" width="76" height="34" rx="17" fill="#10b981" stroke="#a7f3d0" stroke-opacity="0.6" stroke-width="1.5" />
-  <text x="644" y="125" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">
+  <rect x="688" y="102" width="78" height="34" rx="17" fill="#10b981" stroke="#a7f3d0" stroke-opacity="0.6" stroke-width="1.5" />
+  <text x="727" y="125" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff" text-anchor="middle">
     v2.1
   </text>
 
