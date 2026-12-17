@@ -4,7 +4,7 @@
 
 <br /><br />
 
-[![Télécharger v2.1.0](https://img.shields.io/github/v/release/ISK1DER/DentaNova-Pro?label=T%C3%A9l%C3%A9charger%20DentaNova%20Pro&style=for-the-badge&color=0f766e)](https://github.com/ISK1DER/DentaNova-Pro/releases/latest)
+[![Télécharger v2.1.1](https://img.shields.io/github/v/release/ISK1DER/DentaNova-Pro?label=T%C3%A9l%C3%A9charger%20DentaNova%20Pro&style=for-the-badge&color=0f766e)](https://github.com/ISK1DER/DentaNova-Pro/releases/latest)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%20%2F%2011-64%20bits%20LAN-0f172a?style=for-the-badge&logo=windows)](https://github.com/ISK1DER/DentaNova-Pro/releases/latest)
 [![100 % Tunisie](https://img.shields.io/badge/100%25%20Tunisie-DT%20%E2%80%A2%20CNAM%20%E2%80%A2%20TEIF-0284c7?style=for-the-badge)](https://github.com/ISK1DER/DentaNova-Pro/releases/latest)
 [![Essai 30 jours](https://img.shields.io/badge/Essai%20Gratuit-30%20Jours%20%E2%80%A2%200%20DT-059669?style=for-the-badge)](https://github.com/ISK1DER/DentaNova-Pro/releases/latest)
@@ -16,7 +16,7 @@
 </h3>
 
 <p>
-  <a href="https://github.com/ISK1DER/DentaNova-Pro/releases/latest"><strong>⬇️ Télécharger v2.1.0 (Windows)</strong></a>
+  <a href="https://github.com/ISK1DER/DentaNova-Pro/releases/latest"><strong>⬇️ Télécharger v2.1.1 (Windows)</strong></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="https://isk1der.github.io/DentaNova-Pro/"><strong>📄 Kit Commercial &amp; Brochures PDF</strong></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
@@ -223,7 +223,7 @@ Aucune donnée n’est jamais effacée ni prise en otage. Votre base locale rest
 | Canal | Coordonnées & Lien Direct |
 | :--- | :--- |
 | 💬 **WhatsApp & Téléphone Direct** | [**+216 23 646 943**](https://wa.me/21623646943) |
-| 📧 **E-mail Professionnel** | [**iskanderkh@gmail.com**](mailto:iskanderkh@gmail.com) |
+| 📧 **E-mail Professionnel** | [**contact@novasuite-apps.com**](mailto:contact@novasuite-apps.com) |
 | 📄 **Kit Commercial & Brochures PDF** | [**isk1der.github.io/DentaNova-Pro**](https://isk1der.github.io/DentaNova-Pro/) |
 | 📦 **Dernière Release Officielle** | [**github.com/ISK1DER/DentaNova-Pro/releases**](https://github.com/ISK1DER/DentaNova-Pro/releases/latest) |
 
