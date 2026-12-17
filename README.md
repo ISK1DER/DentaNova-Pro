@@ -4,7 +4,7 @@
 
 <br /><br />
 
-[![Télécharger v2.1.1](https://img.shields.io/github/v/release/ISK1DER/DentaNova-Pro?label=T%C3%A9l%C3%A9charger%20DentaNova%20Pro&style=for-the-badge&color=0f766e)](https://github.com/ISK1DER/DentaNova-Pro/releases/latest)
+[![Télécharger v2.1.2](https://img.shields.io/github/v/release/ISK1DER/DentaNova-Pro?label=T%C3%A9l%C3%A9charger%20DentaNova%20Pro&style=for-the-badge&color=0f766e)](https://github.com/ISK1DER/DentaNova-Pro/releases/latest)
 [![Windows 10/11](https://img.shields.io/badge/Windows%2010%20%2F%2011-64%20bits%20LAN-0f172a?style=for-the-badge&logo=windows)](https://github.com/ISK1DER/DentaNova-Pro/releases/latest)
 [![100 % Tunisie](https://img.shields.io/badge/100%25%20Tunisie-DT%20%E2%80%A2%20CNAM%20%E2%80%A2%20TEIF-0284c7?style=for-the-badge)](https://github.com/ISK1DER/DentaNova-Pro/releases/latest)
 [![Essai 30 jours](https://img.shields.io/badge/Essai%20Gratuit-30%20Jours%20%E2%80%A2%200%20DT-059669?style=for-the-badge)](https://github.com/ISK1DER/DentaNova-Pro/releases/latest)
@@ -12,11 +12,11 @@
 
 <h3>
   La suite dentaire tout-en-un pensée à 100 % pour la Tunisie :<br />
-  100 % hors-ligne en réseau local LAN, Imagerie 2D/3D, CNAM &amp; El Fatoora, Écran TV, Tablette PWA &amp; Cloud chiffré AES-256.
+  100 % hors-ligne en réseau local LAN, Imagerie 2D/3D, CNAM &amp; El Fatoora, Écran TV, Tablette PWA Wi-Fi, Scanner Archives Mobile Smart OCR &amp; Cloud chiffré AES-256.
 </h3>
 
 <p>
-  <a href="https://github.com/ISK1DER/DentaNova-Pro/releases/latest"><strong>⬇️ Télécharger v2.1.1 (Windows)</strong></a>
+  <a href="https://github.com/ISK1DER/DentaNova-Pro/releases/latest"><strong>⬇️ Télécharger v2.1.2 (Windows)</strong></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="https://isk1der.github.io/DentaNova-Pro/"><strong>📄 Kit Commercial &amp; Brochures PDF</strong></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
@@ -64,14 +64,14 @@
   <img src="./assets/comparatif-cout-3ans.svg" alt="Comparatif Coût Total sur 3 Ans en DT et Équipements Inclus à 0 DT" width="100%" />
 </p>
 
-| Critère Décisif | **DentaNova Pro v2.1** | **Solutions Cloud par abonnement** | **Logiciels Desktop classiques** |
+| Critère Décisif | **DentaNova Pro v2.1.2** | **Solutions Cloud par abonnement** | **Logiciels Desktop classiques** |
 | :--- | :---: | :---: | :---: |
 | **Fonctionnement hors-ligne & réseau LAN (`< 30 ms`)** | ✅ **100 % autonome (SQLite WAL)** | ❌ Coupé sans connexion Internet | ⚠️ Souvent monoposte ou lent |
 | **100 % Tunisien (`DT` millimes, CNAM DCH, XML TEIF 1.8.8)** | ✅ **Natif & conforme 2026** | ⚠️ Variable / options facturées | ⚠️ Interfaces souvent datées |
 | **Bridge Radiologie + Watch Folder + DICOM + 3D STL** | ✅ **Inclus (chambre noire `#090D16`)** | ❌ Limité ou inexistant | ⚠️ Absent ou logiciel tiers |
 | **Ordonnances FR/AR + Papier vierge + Aperçu + QR Ed25519** | ✅ **Inclus (450+ DPM/PCT)** | ⚠️ Modèles rigides, sans Arabe RTL | ❌ Basique sans QR ni aperçu |
 | **Écran TV Salle d’Attente (`/tv` HDMI/Wi-Fi) + Tablette PWA** | ✅ **Inclus à 0 DT** | 💰 Souvent en option mensuelle | ❌ Absent |
-| **Reprise Archives Papier (scan par dossier) + Import CSV** | ✅ **Assistant guidé inclus** | 💰 Souvent facturé en prestation | ❌ Ressaisie manuelle |
+| **Reprise Archives Papier + Scanner Mobile Smart OCR + CSV** | ✅ **OCR local FR/AR + photo conservée** | 💰 Souvent facturé en prestation | ❌ Ressaisie manuelle |
 | **Rentabilité (Dépenses, Bénéfice Net, Clôture Z, Rétrocession)** | ✅ **Inclus + audit immuable** | ⚠️ Limité au CA brut | ❌ Caisse basique |
 | **Sauvegarde Cloud anti-crash AES-256 sous votre contrôle** | ✅ **Google Drive / OneDrive chiffré** | ⚠️ Dépend du serveur prestataire | ❌ Copie manuelle risquée |
 | **Confidentialité fauteuil (`F9`) & rôles secrétariat stricts** | ✅ **Verrouillage instantané + rôles** | ⚠️ Basique | ❌ Peu cloisonné |
@@ -134,17 +134,17 @@
 | **💊 Ordonnances FR/AR & Papier Vierge** | **450+ spécialités tunisiennes DPM/PCT** (FR + posologie Arabe RTL), alertes bloquantes allergies/grossesse/anticoagulants, QR signé **Ed25519**, certificats médicaux FR/AR, **import de votre papier à en-tête vierge (A5/A4)** et **aperçu avant impression intégré**. |
 | **💳 Caisse DT, CNAM & Fiscalité 2026** | **100 % Dinar Tunisien (`DT` millimes)**, paiements par tranches, **Catalogue CNAM/STMDLP (DCH)**, bordereaux CNAM (60j + **`medecins.txt`**), Notes d’Honoraires (TVA 7 %, timbre, RAS 3 %/10 %, Avoirs immuables, **XML TEIF 1.8.8 El Fatoora**), **Dépenses & Bénéfice Net**, **Clôture Z** et **Rétrocession Multi-Praticiens**. |
 | **📺 Agenda, Écran TV, WhatsApp & CRM** | Planning multi-fauteuils temps réel, rappels **WhatsApp (`0 DT`)** & **SMS Tunisie**, **Recalls 6/12 mois**, **Écran TV Salle d’Attente** (HDMI 2ᵉ écran ou Wi-Fi `/tv` anonymisé + appel vocal FR/AR), pipeline CRM pré-visite et registre **Stérilisation Autoclave**. |
-| **📱 Tablette PWA, Migration & Sécurité** | **Companion Web/PWA sur LAN** (PIN + JWT, photo fauteuil, signature, `.ics`), **Annuaire Partenaires TN** + déduction auto du stock, **Archives Papier (scan dossier par dossier)** + **Import CSV/Excel**, transfert confrère **`.dentapack`**, Cloud **AES-256-GCM** (Google Drive / OneDrive), aide **`(i)` au clic** et touche Confidentialité **`F9`**. |
+| **📱 Tablette PWA Wi-Fi, Scanner OCR & Sécurité** | **Companion Web/PWA sur LAN** (priorisation automatique Wi-Fi/Ethernet `192.168.x.x` sans carte virtuelle, PIN + JWT, photo fauteuil, signature, `.ics`), **Scanner Archives Mobile Smart OCR** (capture photo + OCR local FR/AR + pré-remplissage fiche patient/facture/devis + conservation photo originale), **Annuaire Partenaires TN** + déduction auto du stock, **Archives Papier** + **Import CSV/Excel**, transfert **`.dentapack`**, Cloud **AES-256-GCM**, aide **`(i)`** et touche **`F9`**. |
 
 <details>
-<summary><strong>🔎 Voir la liste détaillée de tous les outils techniques intégrés (v2.1)</strong></summary>
+<summary><strong>🔎 Voir la liste détaillée de tous les outils techniques intégrés (v2.1.2)</strong></summary>
 
 <br />
 
 - **Passerelles Imagerie & Radio :** détection directe et import depuis **Carestream, Owandy, Sidexis 4, Romexis, Vatech, iRYS, AIS**, plus dossier surveillé automatique (**Watch Folder**) et acquisition directe **WIA / TWAIN** (scanner/caméra intra-orale).
 - **Visionneuses cliniques :** lecteur **DICOM (`.dcm`)** multi-coupes, visionneuse **3D (`.stl` / `.obj` / `.ply`)** orientable à la souris, et négatoscope haute précision avec calibration en millimètres pour l’endodontie.
 - **Papier à en-tête personnalisé & impression :** importez votre image ou PDF vierge cabinet (formats A5 ou A4), visualisez instantanément le rendu dans l’aperçu avant impression intégré et imprimez au millimètre près.
-- **Reprise & Migration :** assistant **Archives Papier** pour numériser ou importer des dossiers existants dossier par dossier (images, PDF, WIA/TWAIN), import structuré **CSV/Excel** pour vos fichiers patients existants, et archivage chiffré **`.dentapack`** (avec code PIN) pour adresser un patient à un confrère spécialiste.
+- **Reprise, Migration & Scanner Archives Mobile Smart OCR :** assistant **Archives Papier** (scan WIA/TWAIN dossier par dossier), **Scanner Archives Mobile** depuis smartphone/tablette via PWA avec **OCR local FR/AR** (pré-remplissage automatique des fiches patients, factures, devis et documents cliniques avec conservation de la photo originale), import structuré **CSV/Excel** et paquet chiffré **`.dentapack`** (code PIN) pour confrère spécialiste.
 - **Sécurité & Continuité :** clé cryptographique **Ed25519 + SHA-256**, chiffrement **PBKDF2 + AES-256-GCM** (`.dentabackup`), journal d’audit infalsifiable en base locale, touche rapide **`F9` Confidentialité**, téléchargement accéléré des mises à jour GitHub Releases avec reprise automatique et sauvegarde pré-mise à jour.
 
 </details>
@@ -199,7 +199,7 @@ Utilisez le module intégré **Archives Papier & Migration** : vous pouvez soit 
 <summary><strong>3. Comment configurer l’Écran TV Salle d’Attente et la Tablette Fauteuil ?</strong></summary>
 
 - **Écran TV :** branchez la TV en câble HDMI comme 2ᵉ écran et cliquez sur **Ouvrir l’affichage TV**, ou ouvrez simplement `http://<IP-du-PC-Principal>:<port>/tv` depuis le navigateur de votre Smart TV sur le même Wi-Fi.
-- **Tablette Fauteuil PWA :** scannez le QR code / URL locale depuis votre tablette Android ou iPad et connectez-vous avec votre code **PIN** pour prendre des photos, consulter l’agenda ou faire signer le patient.
+- **Tablette / Smartphone PWA :** l’application sélectionne automatiquement votre adresse **Wi-Fi / Ethernet réelle (`192.168.x.x`)** en ignorant les interfaces virtuelles. Scannez le QR code / URL locale depuis votre appareil, connectez-vous avec votre code **PIN** pour prendre des photos, utiliser le **Scanner Archive Smart OCR** (extraction FR/AR automatique avec conservation de la photo originale), consulter l’agenda ou faire signer le patient.
 
 </details>
 
@@ -229,6 +229,6 @@ Aucune donnée n’est jamais effacée ni prise en otage. Votre base locale rest
 
 <br />
 
-<sub><strong>DentaNova Pro v2.1</strong> — Conçu pour la souveraineté numérique, la rapidité clinique et la conformité des cabinets dentaires en Tunisie.</sub>
+<sub><strong>DentaNova Pro v2.1.2</strong> — Conçu pour la souveraineté numérique, la rapidité clinique et la conformité des cabinets dentaires en Tunisie.</sub>
 
 </div>
